@@ -49,7 +49,7 @@ The goal is to extract insights, identify trends, patterns, and anomalies in the
    - **Histograms:** Age distribution by survival  
    - **Boxplots:** Fare distribution by class / survival  
    - **Scatterplots:** Age vs Fare colored by survival  
-   - **Barplots:** Sex vs Survival, Class vs Survival, Family size vs Survival, Embarkation port vs Survival  
+   - **Barplots:** Sex vs Survival, Class vs Survival, Embarkation port vs Survival  
    - **Pairplot:** Relationships among age, fare, and survival  
    - **Heatmap:** Correlation matrix of numerical features  
 
@@ -58,7 +58,6 @@ The goal is to extract insights, identify trends, patterns, and anomalies in the
    - 1st class passengers had higher survival than 2nd and 3rd class  
    - Young children survived more, elderly had lower survival  
    - Higher fares correlated with better survival chances  
-   - Small families (2–4 members) survived better than solo or very large families  
    - Embarkation port correlated with survival, likely due to class distribution  
    - Female 1st class survival ≈ 97%; Male 3rd class survival ≈ 13%  
 
